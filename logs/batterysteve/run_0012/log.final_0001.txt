@@ -1,0 +1,6 @@
+BatterySteve 1.2.9-b43 built 20251206_005134 on 1000(01g, TA-079v3) CPU:[333/166] B:[100%]
+rt:00:00:29, batt:2, eq:98 mAh /1790 mAh , bV:3.67V v, life:00:06  min, fps:20
+rt:00:00:59, batt:0, eq:83 mAh /1790 mAh , bV:3.67V v, life:00:02  min, fps:20
+rt:00:01:29, batt:0, eq:72 mAh /1790 mAh , bV:3.67V v, life:00:01  min, fps:20
+rt:00:01:59, batt:0, eq:72 mAh /1790 mAh , bV:3.67V v, life:00:01  min, fps:20
+rt:00:02:29, batt:0, eq:72 mAh /1790 mAh , bV:3.67V v, life:00:01  min, fps:20

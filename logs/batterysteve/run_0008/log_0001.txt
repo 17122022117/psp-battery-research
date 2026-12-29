@@ -1,0 +1,4 @@
+BS UNRELIABLE MODE - NUKED
+rt:00:00:29, fps:30, batt:100%
+rt:00:01:00, fps:30, batt:100%
+rt:00:01:30, fps:30, batt:100%
