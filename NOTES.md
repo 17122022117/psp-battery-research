@@ -23,7 +23,15 @@ Goal: believable battery % on a PSP 3000 (TA-092, ARK) with an Ostent "1800 mAh"
 - Planned hook: that import inside power.prx, so icon, callbacks and time left all agree. Untested.
 - Changing remaining mAh also affects scePowerIsSuspendRequired: never hide a real low battery.
 
-## Next
-1. DONE 2026-12-29: read-only logger (logger/) built and installed. Confirmed on the XMB and in the ReSA homebrew game (second session in logs/battlog/2026-12-29-check.csv, no app name reported). Logs to ms0:/SEPLUGINS/battlog.csv.
-2. Full charge, then a full BatterySteve run WITH the logger on (333 MHz, the clock now used daily, usual brightness, no sleeps).
-3. Separate short session with load changes and sleeps; then build the estimator (time-based drain, slowly corrected by voltage).
+## Next (RESUME HERE, paused 2026-12-29 while data is collected)
+Logger 1.0 is installed on the PSP and confirmed. Waiting for two recordings in ms0:/SEPLUGINS/battlog.csv:
+1. Full charge, then BatterySteve at 333 MHz, usual brightness, no sleeps, until it dies.
+2. Recharge, then about 1 h of normal use on battery with 3-4 sleeps of 5-10 min.
+
+Then:
+- Mount the card read-only and copy battlog.csv and the BatterySteve folder's score*.txt and logs/ here.
+  Sessions start at each "# battlog" line; ReSA reports no app name, so tell sessions apart by time and clock.
+- Check whether raw mAh jumps after a wake (gauge) or only sony_pct does (firmware peak reset).
+- Build the estimator (time-based drain by clock and brightness, slowly corrected by voltage) and replay both recordings
+  through it on the PC before writing the correcting plugin.
+- Remove battlog from PLUGINS.TXT when finished (original list: backup/PLUGINS.TXT, not in git).
