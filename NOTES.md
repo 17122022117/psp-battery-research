@@ -24,6 +24,6 @@ Goal: believable battery % on a PSP 3000 (TA-092, ARK) with an Ostent "1800 mAh"
 - Changing remaining mAh also affects scePowerIsSuspendRequired: never hide a real low battery.
 
 ## Next
-1. DONE 2026-12-29: read-only logger (logger/) built and installed. Confirmed on the XMB (logs/battlog/2026-12-29-check.csv); not yet seen in a game. Logs to ms0:/SEPLUGINS/battlog.csv.
+1. DONE 2026-12-29: read-only logger (logger/) built and installed. Confirmed on the XMB and in the ReSA homebrew game (second session in logs/battlog/2026-12-29-check.csv, no app name reported). Logs to ms0:/SEPLUGINS/battlog.csv.
 2. Full charge, then a full BatterySteve run WITH the logger on (333 MHz, the clock now used daily, usual brightness, no sleeps).
 3. Separate short session with load changes and sleeps; then build the estimator (time-based drain, slowly corrected by voltage).

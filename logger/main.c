@@ -8,7 +8,7 @@
 #include <stdio.h>
 #include <string.h>
 
-PSP_MODULE_INFO("battlog", 0x1007, 1, 1);
+PSP_MODULE_INFO("battlog", 0x1007, 1, 0);
 
 #define LOG_PATH    "ms0:/SEPLUGINS/battlog.csv"
 #define MAX_FILE    (16 * 1024 * 1024)
@@ -121,16 +121,16 @@ static int worker(SceSize args, void *argp)
 {
 	static char head[LINE_MAX_ * 2];
 	const char *app;
-	int resumes, now, tick = 0, fast = 0, since_flush = 25, mv = NA, n;
+	int resumes, now, tick = 0, fast = 0, since_flush = 0, mv = NA, n;
 
 	sceKernelDelayThread(8 * 1000 * 1000);  /* let the app finish loading */
 	resolve();
 
 	app = sceKernelInitFileName();
 	if (app && strlen(app) > 150) app = "(long path)";
-	n = sprintf(head, "# battlog 1.1 app=%s apitype=%x\r\n"
+	n = sprintf(head, "# battlog 1.0 app=%s\r\n"
 		"# rtc,up_ms,resumes,ac,supply,status,raw_mah,full_mah,mv,ma,temp,cycle,limit,"
-		"sony_pct,sony_mah,cpu,bus,bright,usb,dropped\r\n", app ? app : "(none)", sceKernelInitApitype());
+		"sony_pct,sony_mah,cpu,bus,bright,usb,dropped\r\n", app ? app : "(no name)");
 	add(head, n);
 	resumes = call(Resumes);
 
