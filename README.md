@@ -4,8 +4,8 @@ Some third-party PSP batteries report a charge that drops too fast in use, then
 jumps up after the PSP has been asleep. This project is about finding out why,
 and correcting it with a plugin.
 
-**Status: research. There is no fix yet.** The logger plugin builds, but has not
-been confirmed on real hardware yet.
+**Status: research. There is no fix yet.** The logger plugin works on the XMB of
+a PSP 3000, but has not been confirmed inside games yet.
 
 ## Findings so far
 
